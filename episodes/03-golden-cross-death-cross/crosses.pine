@@ -1,0 +1,21 @@
+//@version=6
+// Episode 3: the golden cross and the death cross.
+// Paste into TradingView's Pine Editor and add it to a BTCUSD daily chart.
+indicator("Golden cross / death cross", overlay = true)
+
+fast_len = input.int(50, "Fast average (days)")
+slow_len = input.int(200, "Slow average (days)")
+
+fast = ta.sma(close, fast_len)
+slow = ta.sma(close, slow_len)    // the 200-day moving average (episode 1)
+
+golden = ta.crossover(fast, slow)  // fast crosses above slow
+death = ta.crossunder(fast, slow)  // fast crosses below slow
+
+plot(fast, "Fast average", color = #4DA3FF, linewidth = 2)
+plot(slow, "Slow average", color = #F7931A, linewidth = 3)
+plotshape(golden, "Golden cross", shape.circle, location.belowbar, color = #F7C948, size = size.small)
+plotshape(death, "Death cross", shape.circle, location.abovebar, color = #FF5C7A, size = size.small)
+
+alertcondition(golden, "Golden cross", "50-day average crossed above the 200-day average")
+alertcondition(death, "Death cross", "50-day average crossed below the 200-day average")
