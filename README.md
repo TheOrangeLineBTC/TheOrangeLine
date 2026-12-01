@@ -24,6 +24,7 @@ TradingView version (`.pine`) you can paste into the Pine Editor.
 | # | Indicator | Code | Video |
 |---|-----------|------|-------|
 | 1 | 200-day moving average | [episodes/01-200-day-moving-average](episodes/01-200-day-moving-average) | coming soon |
+| 2 | Mayer Multiple | [episodes/02-mayer-multiple](episodes/02-mayer-multiple) | coming soon |
 
 ## Data
 

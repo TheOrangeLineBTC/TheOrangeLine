@@ -1,0 +1,21 @@
+//@version=6
+// Episode 2: the Mayer Multiple = price / 200-day moving average.
+// Paste into TradingView's Pine Editor and add it to a BTCUSD daily chart.
+// It opens in its own pane under the price.
+indicator("Mayer Multiple", overlay = false)
+
+length = input.int(200, "Days in the average")
+high_level = input.float(2.4, "High level")
+low_level = input.float(0.8, "Low level")
+
+ma = ta.sma(close, length)    // the 200-day moving average (episode 1)
+mayer = close / ma            // the whole indicator
+
+plot(mayer, "Mayer Multiple", color = #2CCFB8, linewidth = 2)
+hline(1, "On the average", color = #F7931A, linestyle = hline.style_solid)
+hline(high_level, "High level", color = #FF5C7A, linestyle = hline.style_dashed)
+hline(low_level, "Low level", color = #4DA3FF, linestyle = hline.style_dashed)
+bgcolor(mayer > high_level ? color.new(#FF5C7A, 85) : mayer < low_level ? color.new(#4DA3FF, 85) : na, title = "Zones")
+
+alertcondition(ta.crossover(mayer, high_level), "Above high level", "Mayer Multiple crossed above the high level")
+alertcondition(ta.crossunder(mayer, low_level), "Below low level", "Mayer Multiple crossed below the low level")
