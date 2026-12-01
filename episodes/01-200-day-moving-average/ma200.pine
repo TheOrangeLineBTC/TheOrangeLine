@@ -1,0 +1,16 @@
+//@version=6
+// Episode 1: the 200-day moving average.
+// Paste into TradingView's Pine Editor and add it to a BTCUSD daily chart.
+// Note: TradingView's crypto charts have one bar per calendar day, so 200 bars = 200 days.
+indicator("200-day moving average", overlay = true)
+
+length = input.int(200, "Days")
+ma = ta.sma(close, length)           // average of the last 200 daily closes
+
+above = close > ma
+plot(ma, "200-day MA", color = #F7931A, linewidth = 3)
+bgcolor(above ? color.new(#2CCFB8, 90) : color.new(#FF5C7A, 88), title = "Above / below")
+
+// Optional alerts when the price crosses the line
+alertcondition(ta.crossover(close, ma),  "Crossed above", "BTC crossed above its 200-day average")
+alertcondition(ta.crossunder(close, ma), "Crossed below", "BTC crossed below its 200-day average")

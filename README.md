@@ -1,0 +1,41 @@
+# Bitcoin indicators, explained simply
+
+The code behind every chart in the **The Orange Line** YouTube series.
+Each episode explains one Bitcoin indicator in plain English: what it is,
+how to build it, and when it helps (and when it doesn't).
+
+All data is free and needs no API key or account.
+
+## Run it
+
+You need Python 3.10 or newer.
+
+```bash
+pip install -r requirements.txt
+python episodes/01-200-day-moving-average/ma200.py
+```
+
+The script downloads daily Bitcoin prices, builds the indicator, prints a few
+facts and saves `chart.png` next to itself. Each episode folder also has a
+TradingView version (`.pine`) you can paste into the Pine Editor.
+
+## Episodes
+
+| # | Indicator | Code | Video |
+|---|-----------|------|-------|
+| 1 | 200-day moving average | [episodes/01-200-day-moving-average](episodes/01-200-day-moving-average) | coming soon |
+
+## Data
+
+Daily prices come from [Blockchain.com's charts API](https://www.blockchain.com/explorer/charts)
+(average USD price across major exchanges, back to 2010). See [`common/data.py`](common/data.py).
+Downloads are cached in `data/` for a day.
+
+## Not financial advice
+
+This repo is for education. Indicators describe the past; none of them can
+tell you what the price will do next.
+
+## License
+
+MIT, so use the code however you like.
