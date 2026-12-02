@@ -1,0 +1,19 @@
+//@version=6
+// Episode 4: the Pi Cycle Top indicator.
+// Paste into TradingView's Pine Editor and add it to a BTCUSD daily chart.
+indicator("Pi Cycle Top", overlay = true)
+
+fast_len = input.int(111, "Fast average (days)")
+slow_len = input.int(350, "Slow average (days)")
+mult = input.float(2.0, "Slow average multiplier")
+
+fast = ta.sma(close, fast_len)
+slow = ta.sma(close, slow_len) * mult   // the 350-day average, doubled
+
+top = ta.crossover(fast, slow)          // the 111-day crosses above the doubled line
+
+plot(fast, "111-day average", color = #4DA3FF, linewidth = 2)
+plot(slow, "2 x 350-day average", color = #F7931A, linewidth = 3)
+plotshape(top, "Pi Cycle Top signal", shape.circle, location.abovebar, color = #F7C948, size = size.small)
+
+alertcondition(top, "Pi Cycle Top", "111-day average crossed above 2 x the 350-day average")
