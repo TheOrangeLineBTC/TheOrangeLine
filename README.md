@@ -26,6 +26,7 @@ TradingView version (`.pine`) you can paste into the Pine Editor.
 | 1 | 200-day moving average | [episodes/01-200-day-moving-average](episodes/01-200-day-moving-average) | [watch](https://youtu.be/GWnjhPrk32k) |
 | 2 | Mayer Multiple | [episodes/02-mayer-multiple](episodes/02-mayer-multiple) | [watch](https://youtu.be/fel0ssZO398) |
 | 3 | Golden cross & death cross | [episodes/03-golden-cross-death-cross](episodes/03-golden-cross-death-cross) | [watch](https://youtu.be/4mGxAvBRz54) |
+| 4 | Pi Cycle Top | [episodes/04-pi-cycle-top](episodes/04-pi-cycle-top) | [watch](https://youtu.be/LzRBWiauuIY) |
 
 ## Data
 
