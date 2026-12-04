@@ -1,0 +1,32 @@
+//@version=6
+// Episode 6: the logarithmic growth curve and its rainbow bands.
+// Paste into TradingView's Pine Editor and add it to a BTCUSD chart, ideally on a log scale
+// (right-click the price axis > Logarithmic). Any timeframe works.
+// a and b come from fitting every daily price since 2010 (see log_growth_curve.py, data to Dec 2026).
+// Re-run the Python script to refit them; the curve shifts a little every time new data is added.
+indicator("Log growth curve + rainbow bands", overlay = true)
+
+a = input.float(-16.163, "a (constant, log10)")
+b = input.float(5.588, "b (power)")
+
+// days since Bitcoin's first block, Jan 3 2009
+days = (time - timestamp("UTC", 2009, 1, 3, 0, 0)) / 86400000.0
+curve = math.pow(10, a + b * math.log10(days))
+
+p025 = plot(curve * 0.25, "0.25x", color = color.new(#4F7BFF, 40))
+p05  = plot(curve * 0.5,  "0.5x",  color = color.new(#2CCFB8, 40))
+p1   = plot(curve,        "Log growth curve", color = #F7931A, linewidth = 3)
+p2   = plot(curve * 2,    "2x",    color = color.new(#86D65A, 40))
+p4   = plot(curve * 4,    "4x",    color = color.new(#F2D649, 40))
+p8   = plot(curve * 8,    "8x",    color = color.new(#FF8A4C, 40))
+p16  = plot(curve * 16,   "16x",   color = color.new(#FF4F7B, 40))
+
+fill(p025, p05, color = color.new(#4F7BFF, 85))
+fill(p05,  p1,  color = color.new(#2CCFB8, 85))
+fill(p1,   p2,  color = color.new(#86D65A, 85))
+fill(p2,   p4,  color = color.new(#F2D649, 85))
+fill(p4,   p8,  color = color.new(#FF8A4C, 85))
+fill(p8,   p16, color = color.new(#FF4F7B, 85))
+
+// price as a multiple of the curve, shown in the data window
+plot(close / curve, "Price / curve", display = display.data_window)
