@@ -1,0 +1,23 @@
+//@version=6
+// Episode 8: The Relative Strength Index (RSI).
+// Paste into TradingView's Pine Editor and add it to a BTCUSD chart. The 14 periods follow the
+// chart's timeframe: 14 days on a daily chart, 14 weeks on a weekly chart, 14 hours on an hourly chart.
+indicator("RSI (The Orange Line)", shorttitle = "RSI", overlay = false)
+
+len  = input.int(14, "Periods")
+high = input.int(70, "Overbought line")
+low  = input.int(30, "Oversold line")
+
+change  = ta.change(close)
+avgGain = ta.rma(math.max(change, 0), len)    // Wilder's smoothing, same as the Python version
+avgLoss = ta.rma(math.max(-change, 0), len)
+rsi = avgLoss == 0 ? 100 : 100 - 100 / (1 + avgGain / avgLoss)
+
+h1 = hline(high, "Overbought", color = #2CCFB8, linestyle = hline.style_dashed)
+h0 = hline(low, "Oversold", color = #FF5C7A, linestyle = hline.style_dashed)
+hline(50, "Middle", color = color.new(#8B98A8, 60), linestyle = hline.style_dotted)
+plot(rsi, "RSI", color = #4DA3FF, linewidth = 2)
+bgcolor(rsi > high ? color.new(#2CCFB8, 88) : rsi < low ? color.new(#FF5C7A, 88) : na, title = "Zones")
+
+alertcondition(ta.crossover(rsi, high), "RSI crossed above 70", "RSI crossed above the overbought line")
+alertcondition(ta.crossunder(rsi, low), "RSI crossed below 30", "RSI crossed below the oversold line")

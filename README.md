@@ -30,6 +30,7 @@ TradingView version (`.pine`) you can paste into the Pine Editor.
 | 5 | 200-week moving average | [episodes/05-200-week-moving-average](episodes/05-200-week-moving-average) | [watch](https://youtu.be/iQqICihbjvw) |
 | 6 | Log growth curve & rainbow bands | [episodes/06-log-growth-curve](episodes/06-log-growth-curve) | [watch](https://youtu.be/EcgZAVIaHGs) |
 | 7 | Bollinger Bands | [episodes/07-bollinger-bands](episodes/07-bollinger-bands) | [watch](https://youtu.be/SvcGWkkfVnQ) |
+| 8 | Relative Strength Index (RSI) | [episodes/08-relative-strength-index](episodes/08-relative-strength-index) | [watch](https://youtu.be/NkKm18OhLXQ) |
 
 Watch them all in order: [Bitcoin Indicators, Explained Simply](https://www.youtube.com/playlist?list=PLNW7rurFaOuw)
 
