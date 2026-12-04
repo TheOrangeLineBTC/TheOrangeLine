@@ -28,6 +28,7 @@ TradingView version (`.pine`) you can paste into the Pine Editor.
 | 3 | Golden cross & death cross | [episodes/03-golden-cross-death-cross](episodes/03-golden-cross-death-cross) | [watch](https://youtu.be/4mGxAvBRz54) |
 | 4 | Pi Cycle Top | [episodes/04-pi-cycle-top](episodes/04-pi-cycle-top) | [watch](https://youtu.be/LzRBWiauuIY) |
 | 5 | 200-week moving average | [episodes/05-200-week-moving-average](episodes/05-200-week-moving-average) | [watch](https://youtu.be/iQqICihbjvw) |
+| 6 | Log growth curve & rainbow bands | [episodes/06-log-growth-curve](episodes/06-log-growth-curve) | [watch](https://youtu.be/EcgZAVIaHGs) |
 
 Watch them all in order: [Bitcoin Indicators, Explained Simply](https://www.youtube.com/playlist?list=PLNW7rurFaOuw)
 
