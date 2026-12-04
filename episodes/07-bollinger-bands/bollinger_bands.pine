@@ -1,0 +1,28 @@
+//@version=6
+// Episode 7: Bollinger Bands.
+// Paste into TradingView's Pine Editor and add it to a BTCUSD chart. The 20 periods follow the
+// chart's timeframe: 20 days on a daily chart, 20 weeks on a weekly chart, 20 hours on an hourly chart.
+indicator("Bollinger Bands (The Orange Line)", shorttitle = "BB", overlay = true)
+
+len  = input.int(20, "Periods")
+mult = input.float(2.0, "Standard deviations")
+
+middle = ta.sma(close, len)
+sd     = ta.stdev(close, len)          // population standard deviation, like the Python version
+upper  = middle + mult * sd
+lower  = middle - mult * sd
+bandwidth = (upper - lower) / middle
+pctB = (close - lower) / (upper - lower)
+
+pu = plot(upper, "Upper band", color = #4DA3FF, linewidth = 2)
+pl = plot(lower, "Lower band", color = #4DA3FF, linewidth = 2)
+plot(middle, "20-period average", color = #F7931A, linewidth = 2)
+fill(pu, pl, color = color.new(#4DA3FF, 88), title = "Band fill")
+
+// a squeeze: bandwidth at its lowest in the last 6 months of bars
+squeeze = bandwidth <= ta.lowest(bandwidth, 180)
+bgcolor(squeeze ? color.new(#EDF0F3, 85) : na, title = "Squeeze")
+
+alertcondition(ta.crossunder(close, lower), "Closed below the lower band", "Price closed below the lower Bollinger Band")
+alertcondition(ta.crossover(close, upper), "Closed above the upper band", "Price closed above the upper Bollinger Band")
+alertcondition(squeeze, "Squeeze", "Bollinger bandwidth at a 180-bar low")

@@ -29,6 +29,7 @@ TradingView version (`.pine`) you can paste into the Pine Editor.
 | 4 | Pi Cycle Top | [episodes/04-pi-cycle-top](episodes/04-pi-cycle-top) | [watch](https://youtu.be/LzRBWiauuIY) |
 | 5 | 200-week moving average | [episodes/05-200-week-moving-average](episodes/05-200-week-moving-average) | [watch](https://youtu.be/iQqICihbjvw) |
 | 6 | Log growth curve & rainbow bands | [episodes/06-log-growth-curve](episodes/06-log-growth-curve) | [watch](https://youtu.be/EcgZAVIaHGs) |
+| 7 | Bollinger Bands | [episodes/07-bollinger-bands](episodes/07-bollinger-bands) | [watch](https://youtu.be/SvcGWkkfVnQ) |
 
 Watch them all in order: [Bitcoin Indicators, Explained Simply](https://www.youtube.com/playlist?list=PLNW7rurFaOuw)
 
