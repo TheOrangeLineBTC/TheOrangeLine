@@ -17,7 +17,8 @@ python episodes/01-200-day-moving-average/ma200.py
 
 The script downloads daily Bitcoin prices, builds the indicator, prints a few
 facts and saves `chart.png` next to itself. Each episode folder also has a
-TradingView version (`.pine`) you can paste into the Pine Editor.
+TradingView version (`.pine`) you can paste into the Pine Editor (except Episode 9: the
+Fear & Greed Index isn't a TradingView data series).
 
 ## Episodes
 
@@ -31,6 +32,7 @@ TradingView version (`.pine`) you can paste into the Pine Editor.
 | 6 | Log growth curve & rainbow bands | [episodes/06-log-growth-curve](episodes/06-log-growth-curve) | [watch](https://youtu.be/EcgZAVIaHGs) |
 | 7 | Bollinger Bands | [episodes/07-bollinger-bands](episodes/07-bollinger-bands) | [watch](https://youtu.be/SvcGWkkfVnQ) |
 | 8 | Relative Strength Index (RSI) | [episodes/08-relative-strength-index](episodes/08-relative-strength-index) | [watch](https://youtu.be/NkKm18OhLXQ) |
+| 9 | Crypto Fear & Greed Index | [episodes/09-fear-and-greed-index](episodes/09-fear-and-greed-index) | [watch](https://youtu.be/gpua9Mm4InA) |
 
 Watch them all in order: [Bitcoin Indicators, Explained Simply](https://www.youtube.com/playlist?list=PLNW7rurFaOuw)
 
@@ -39,6 +41,8 @@ Watch them all in order: [Bitcoin Indicators, Explained Simply](https://www.yout
 Daily prices come from [Blockchain.com's charts API](https://www.blockchain.com/explorer/charts)
 (average USD price across major exchanges, back to 2010). See [`common/data.py`](common/data.py).
 Downloads are cached in `data/` for a day.
+Episode 9 also reads the [Crypto Fear & Greed Index](https://alternative.me/crypto/fear-and-greed-index/)
+from Alternative.me's free API (credit "Source: alternative.me" wherever you show it).
 
 ## Not financial advice
 
