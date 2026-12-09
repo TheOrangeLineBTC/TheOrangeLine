@@ -17,8 +17,8 @@ python episodes/01-200-day-moving-average/ma200.py
 
 The script downloads daily Bitcoin prices, builds the indicator, prints a few
 facts and saves `chart.png` next to itself. Each episode folder also has a
-TradingView version (`.pine`) you can paste into the Pine Editor (except Episodes 9 to 11: the
-Fear & Greed Index isn't a TradingView data series, and the realized price and MVRV need blockchain data).
+TradingView version (`.pine`) you can paste into the Pine Editor (except Episodes 9 to 12: the
+Fear & Greed Index isn't a TradingView data series, and the realized price, MVRV and MVRV Z-Score need blockchain data).
 
 ## Episodes
 
@@ -35,6 +35,7 @@ Fear & Greed Index isn't a TradingView data series, and the realized price and M
 | 9 | Crypto Fear & Greed Index | [episodes/09-fear-and-greed-index](episodes/09-fear-and-greed-index) | [watch](https://youtu.be/gpua9Mm4InA) |
 | 10 | Realized Price | [episodes/10-realized-price](episodes/10-realized-price) | [watch](https://youtu.be/tKa53IvZs1Y) |
 | 11 | MVRV ratio | [episodes/11-mvrv-ratio](episodes/11-mvrv-ratio) | [watch](https://youtu.be/X-4f5xDGovo) |
+| 12 | MVRV Z-Score | [episodes/12-mvrv-z-score](episodes/12-mvrv-z-score) | [watch](https://youtu.be/wTh39ADYG98) |
 
 Watch them all in order: [Bitcoin Indicators, Explained Simply](https://www.youtube.com/playlist?list=PLNW7rurFaOuw)
 The on-chain series (Episode 10 on): [Bitcoin On-Chain Indicators, Explained Simply](https://www.youtube.com/playlist?list=PLQ7wCX6rB-ZU)
@@ -46,7 +47,7 @@ Daily prices come from [Blockchain.com's charts API](https://www.blockchain.com/
 Downloads are cached in `data/` for a day.
 Episode 9 also reads the [Crypto Fear & Greed Index](https://alternative.me/crypto/fear-and-greed-index/)
 from Alternative.me's free API (credit "Source: alternative.me" wherever you show it).
-Episodes 10 and 11 read on-chain data (realized price) and daily closes from [Bitview](https://bitview.space),
+Episodes 10 to 12 read on-chain data (realized price, market cap and realized cap) and daily closes from [Bitview](https://bitview.space),
 free and under CC BY 4.0 (credit "Data: Bitview (bitview.space), CC BY 4.0" wherever you show it).
 
 ## Not financial advice
