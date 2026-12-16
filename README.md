@@ -17,8 +17,8 @@ python episodes/01-200-day-moving-average/ma200.py
 
 The script downloads daily Bitcoin prices, builds the indicator, prints a few
 facts and saves `chart.png` next to itself. Each episode folder also has a
-TradingView version (`.pine`) you can paste into the Pine Editor (except Episodes 9 to 14: the
-Fear & Greed Index isn't a TradingView data series, and the realized price, MVRV, MVRV Z-Score, Puell Multiple and Hash Ribbons need blockchain data).
+TradingView version (`.pine`) you can paste into the Pine Editor (except Episodes 9 to 15: the
+Fear & Greed Index isn't a TradingView data series, and the realized price, MVRV, MVRV Z-Score, Puell Multiple, Hash Ribbons and NUPL need blockchain data).
 
 ## Episodes
 
@@ -38,6 +38,7 @@ Fear & Greed Index isn't a TradingView data series, and the realized price, MVRV
 | 12 | MVRV Z-Score | [episodes/12-mvrv-z-score](episodes/12-mvrv-z-score) | [watch](https://youtu.be/wTh39ADYG98) |
 | 13 | Puell Multiple | [episodes/13-puell-multiple](episodes/13-puell-multiple) | [watch](https://youtu.be/OxRPR1sNYbc) |
 | 14 | Hash Ribbons | [episodes/14-hash-ribbons](episodes/14-hash-ribbons) | [watch](https://youtu.be/at2RZ4-WzUI) |
+| 15 | NUPL (Net Unrealized Profit and Loss) | [episodes/15-nupl](episodes/15-nupl) | [watch](https://youtu.be/ztRNYJkUKRo) |
 
 Watch them all in order: [Bitcoin Indicators, Explained Simply](https://www.youtube.com/playlist?list=PLNW7rurFaOuw)
 The on-chain series (Episode 10 on): [Bitcoin On-Chain Indicators, Explained Simply](https://www.youtube.com/playlist?list=PLQ7wCX6rB-ZU)
@@ -49,7 +50,7 @@ Daily prices come from [Blockchain.com's charts API](https://www.blockchain.com/
 Downloads are cached in `data/` for a day.
 Episode 9 also reads the [Crypto Fear & Greed Index](https://alternative.me/crypto/fear-and-greed-index/)
 from Alternative.me's free API (credit "Source: alternative.me" wherever you show it).
-Episodes 10 to 14 read on-chain data (realized price, market cap, realized cap, the value of newly mined coins and the hash rate) and daily closes from [Bitview](https://bitview.space),
+Episodes 10 to 15 read on-chain data (realized price, market cap, realized cap, the value of newly mined coins, the hash rate and long/short-term holder NUPL) and daily closes from [Bitview](https://bitview.space),
 free and under CC BY 4.0 (credit "Data: Bitview (bitview.space), CC BY 4.0" wherever you show it).
 
 ## Not financial advice
