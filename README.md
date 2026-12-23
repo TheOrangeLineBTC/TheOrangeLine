@@ -17,8 +17,9 @@ python episodes/01-200-day-moving-average/ma200.py
 
 The script downloads daily Bitcoin prices, builds the indicator, prints a few
 facts and saves `chart.png` next to itself. Each episode folder also has a
-TradingView version (`.pine`) you can paste into the Pine Editor (except Episodes 9 to 16: the
-Fear & Greed Index isn't a TradingView data series, and the realized price, MVRV, MVRV Z-Score, Puell Multiple, Hash Ribbons, NUPL and SOPR need blockchain data).
+TradingView version (`.pine`) you can paste into the Pine Editor (except Episodes 9 to 17: the
+Fear & Greed Index isn't a TradingView data series, and the realized price, MVRV, MVRV Z-Score, Puell Multiple, Hash Ribbons, NUPL and SOPR need blockchain data,
+and Episode 17 compares four halving cycles on one calendar).
 
 ## Episodes
 
@@ -40,6 +41,7 @@ Fear & Greed Index isn't a TradingView data series, and the realized price, MVRV
 | 14 | Hash Ribbons | [episodes/14-hash-ribbons](episodes/14-hash-ribbons) | [watch](https://youtu.be/at2RZ4-WzUI) |
 | 15 | NUPL (Net Unrealized Profit and Loss) | [episodes/15-nupl](episodes/15-nupl) | [watch](https://youtu.be/ztRNYJkUKRo) |
 | 16 | SOPR (Spent Output Profit Ratio) | [episodes/16-sopr](episodes/16-sopr) | [watch](https://youtu.be/ifYTfhptUqg) |
+| 17 | Halving cycle | [episodes/17-halving-cycle](episodes/17-halving-cycle) | [watch](https://youtu.be/cS6ECgBFDCk) |
 
 Watch them all in order: [Bitcoin Indicators, Explained Simply](https://www.youtube.com/playlist?list=PLNW7rurFaOuw)
 The on-chain series (Episode 10 on): [Bitcoin On-Chain Indicators, Explained Simply](https://www.youtube.com/playlist?list=PLQ7wCX6rB-ZU)
@@ -52,7 +54,7 @@ Downloads are cached in `data/` for a day.
 Episode 9 also reads the [Crypto Fear & Greed Index](https://alternative.me/crypto/fear-and-greed-index/)
 from Alternative.me's free API (credit "Source: alternative.me" wherever you show it).
 Episodes 10 to 16 read on-chain data (realized price, market cap, realized cap, the value of newly mined coins, the hash rate, long/short-term holder NUPL and SOPR) and daily closes from [Bitview](https://bitview.space),
-free and under CC BY 4.0 (credit "Data: Bitview (bitview.space), CC BY 4.0" wherever you show it).
+free and under CC BY 4.0. Episode 17 reads its daily prices from there too (credit "Data: Bitview (bitview.space), CC BY 4.0" wherever you show it).
 
 ## Not financial advice
 
