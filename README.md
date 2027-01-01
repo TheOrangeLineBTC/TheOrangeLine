@@ -44,6 +44,7 @@ Episode 17 compares four halving cycles on one calendar, and Episode 18 needs Bi
 | 17 | Halving cycle | [episodes/17-halving-cycle](episodes/17-halving-cycle) | [watch](https://youtu.be/cS6ECgBFDCk) |
 | 18 | Stock-to-Flow | [episodes/18-stock-to-flow](episodes/18-stock-to-flow) | [watch](https://youtu.be/gfXmskXHyyk) |
 | 19 | Long-term vs short-term holder realized price | [episodes/19-holder-realized-price](episodes/19-holder-realized-price) | [watch](https://youtu.be/u-av_JSpnGY) |
+| 20 | MACD (Moving Average Convergence Divergence) | [episodes/20-macd](episodes/20-macd) | [watch](https://youtu.be/q9wdYfgSsAI) |
 
 Watch them all in order: [Bitcoin Indicators, Explained Simply](https://www.youtube.com/playlist?list=PLNW7rurFaOuw)
 The on-chain series (Episode 10 on): [Bitcoin On-Chain Indicators, Explained Simply](https://www.youtube.com/playlist?list=PLQ7wCX6rB-ZU)
@@ -56,7 +57,7 @@ Downloads are cached in `data/` for a day.
 Episode 9 also reads the [Crypto Fear & Greed Index](https://alternative.me/crypto/fear-and-greed-index/)
 from Alternative.me's free API (credit "Source: alternative.me" wherever you show it).
 Episodes 10 to 16 read on-chain data (realized price, market cap, realized cap, the value of newly mined coins, the hash rate, long/short-term holder NUPL and SOPR) and daily closes from [Bitview](https://bitview.space),
-free and under CC BY 4.0. Episodes 17 and 18 read their daily prices from there too, and Episode 18 the supply. Episode 19 reads the holder data from there and moves its split from 150 to 155 days (credit "Data: Bitview (bitview.space), CC BY 4.0" wherever you show it).
+free and under CC BY 4.0. Episodes 17 and 18 read their daily prices from there too, and Episode 18 the supply. Episode 19 reads the holder data from there and moves its split from 150 to 155 days. Episode 20 reads its daily prices from there (credit "Data: Bitview (bitview.space), CC BY 4.0" wherever you show it).
 
 ## Not financial advice
 

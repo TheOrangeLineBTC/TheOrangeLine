@@ -1,0 +1,24 @@
+//@version=6
+// Episode 20: MACD (Moving Average Convergence Divergence).
+// Paste into TradingView's Pine Editor and add it to a BTCUSD chart. The periods follow the chart's
+// timeframe: days on a daily chart, weeks on a weekly chart, hours on an hourly chart.
+indicator("MACD (The Orange Line)", shorttitle = "MACD", overlay = false)
+
+fastLen   = input.int(12, "Fast average")
+slowLen   = input.int(26, "Slow average")
+signalLen = input.int(9, "Signal line")
+asPercent = input.bool(false, "Show as a percentage of the slow average (to compare different years)")
+
+fast = ta.ema(close, fastLen)
+slow = ta.ema(close, slowLen)
+macdLine   = asPercent ? (fast - slow) / slow * 100 : fast - slow
+signalLine = ta.ema(macdLine, signalLen)
+hist = macdLine - signalLine
+
+plot(hist, "Histogram", style = plot.style_columns, color = hist > 0 ? color.new(#16C784, 40) : color.new(#EA3943, 40))
+plot(macdLine, "MACD", color = #F7931A, linewidth = 2)
+plot(signalLine, "Signal line", color = #4DA3FF, linewidth = 2)
+hline(0, "Zero line", color = #8B98A8, linestyle = hline.style_solid)
+
+alertcondition(ta.crossover(macdLine, signalLine), "Bullish cross", "MACD crossed above its signal line")
+alertcondition(ta.crossunder(macdLine, signalLine), "Bearish cross", "MACD crossed below its signal line")
